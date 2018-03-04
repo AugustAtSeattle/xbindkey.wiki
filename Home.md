@@ -1,9 +1,13 @@
 Welcome to the xbindkey wiki!
+
 "xte 'mouseclick 1' 'Sleep 3' 'keydown Control_L' 'keydown Shift_L' 'key Tab' 'keyup Control_L' 'keyup Shift_L'"
 b:6
+
 "xte 'mouseclick 1' 'Sleep 3' 'keydown Control_L'  'key Tab' 'keyup Control_L' "
 b:7
+
 "xte 'mouseclick 1' 'Sleep 3' 'keydown Control_L'  'key w' 'keyup Control_L' "
 b:8
+
 "`xte 'keydown Control_L'  'key c' 'keyup Control_L' 'key Return'` && google-chrome && `xte 'keydown Control_L'  'key v' 'keyup Control_L' 'key Return'`"
 b:9
